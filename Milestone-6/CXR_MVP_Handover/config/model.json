@@ -1,0 +1,167 @@
+{
+  "labels": [
+    "Effusion",
+    "Cardiomegaly",
+    "Pneumothorax",
+    "Atelectasis",
+    "Consolidation",
+    "Mass",
+    "Nodule"
+  ],
+  "weights": {
+    "densenet121_B_filtered": [
+      0.26666666666666666,
+      0.4666666666666667,
+      0.2333333333333333,
+      0.26666666666666666,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.5333333333333333
+    ],
+    "final_efficientnet_b0_F3_42": [
+      0.4666666666666667,
+      0.26666666666666666,
+      0.2333333333333333,
+      0.4666666666666667,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.2333333333333333
+    ],
+    "B50_nih_raw": [
+      0.26666666666666666,
+      0.26666666666666666,
+      0.5333333333333333,
+      0.26666666666666666,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.2333333333333333
+    ]
+  },
+  "registry": {
+    "densenet121_B_filtered": {
+      "stage": "B2",
+      "arch": "densenet121",
+      "filter": "F1",
+      "sha256": "a792181a66b16a0aaff89d292c122f2faf9cd74d32904cf2e2fa1417e2a45bdf",
+      "dropout": 0.2,
+      "percentile": [
+        1,
+        99
+      ],
+      "kind": "standard",
+      "labels": [
+        "Effusion",
+        "Cardiomegaly",
+        "Pneumothorax",
+        "Atelectasis",
+        "Consolidation",
+        "Mass",
+        "Nodule"
+      ],
+      "image_size": 384,
+      "mean": 0.449,
+      "std": 0.226,
+      "checkpoint_status": "hash_verified",
+      "inference_verified": false,
+      "resolved_sha256": "a792181a66b16a0aaff89d292c122f2faf9cd74d32904cf2e2fa1417e2a45bdf",
+      "file": "models/densenet121_B_filtered.pt"
+    },
+    "final_efficientnet_b0_F3_42": {
+      "stage": "B35",
+      "arch": "efficientnet_b0",
+      "filter": "F3",
+      "run_hash": "4b28fde381a3265f11f322aae2f05881bfc61cd1273a0227cc29809ddc51dd72",
+      "epoch": 5,
+      "dropout": 0.2,
+      "percentile": [
+        1,
+        99
+      ],
+      "kind": "standard",
+      "labels": [
+        "Effusion",
+        "Cardiomegaly",
+        "Pneumothorax",
+        "Atelectasis",
+        "Consolidation",
+        "Mass",
+        "Nodule"
+      ],
+      "image_size": 384,
+      "mean": 0.449,
+      "std": 0.226,
+      "checkpoint_status": "found_unverified",
+      "inference_verified": false,
+      "resolved_sha256": "ef2bd00f66f489f9f0ec27cf3fce706a1015f751fc6b94d39484fea8faa5539d",
+      "file": "models/final_efficientnet_b0_F3_42.pt",
+      "sha256": "ef2bd00f66f489f9f0ec27cf3fce706a1015f751fc6b94d39484fea8faa5539d"
+    },
+    "B50_nih_raw": {
+      "stage": "B5",
+      "arch": "densenet121",
+      "filter": "F0",
+      "run_hash": "6b84a916a56a62147d4aeecad08541925540f612a4db2116267e5f40d81a6252",
+      "epoch": 2,
+      "dropout": 0.2,
+      "percentile": [
+        1,
+        99
+      ],
+      "kind": "nih",
+      "labels": [
+        "Effusion",
+        "Cardiomegaly",
+        "Pneumothorax",
+        "Atelectasis",
+        "Consolidation",
+        "Mass",
+        "Nodule"
+      ],
+      "image_size": 384,
+      "mean": 0.449,
+      "std": 0.226,
+      "checkpoint_status": "found_unverified",
+      "inference_verified": false,
+      "resolved_sha256": "a1710bb4d93dad031b397850ad8c4acc7d9a7572f8c9bbda2228fafef2ba5cd0",
+      "file": "models/B50_nih_raw.pt",
+      "sha256": "a1710bb4d93dad031b397850ad8c4acc7d9a7572f8c9bbda2228fafef2ba5cd0"
+    }
+  },
+  "calibration": {
+    "Effusion": {
+      "coef": 0.9152427467430582,
+      "intercept": 0.0014231535208707692,
+      "threshold": 0.5772987420786035
+    },
+    "Cardiomegaly": {
+      "coef": 0.9641046285959578,
+      "intercept": -0.07923773232942471,
+      "threshold": 0.10952851155834478
+    },
+    "Pneumothorax": {
+      "coef": 0.6823765411915913,
+      "intercept": -0.09511178934295064,
+      "threshold": 0.21145129435774956
+    },
+    "Atelectasis": {
+      "coef": 0.6589905331716233,
+      "intercept": -0.07846012690115116,
+      "threshold": 0.5342942014023698
+    },
+    "Consolidation": {
+      "coef": 0.5489746582223506,
+      "intercept": -0.8080673398842612,
+      "threshold": 0.169244675642538
+    },
+    "Mass": {
+      "coef": 0.9157194833390687,
+      "intercept": 0.1680837693329762,
+      "threshold": 0.2334733946134099
+    },
+    "Nodule": {
+      "coef": 0.7610404202765434,
+      "intercept": -0.16923328453852887,
+      "threshold": 0.3230865333988236
+    }
+  }
+}

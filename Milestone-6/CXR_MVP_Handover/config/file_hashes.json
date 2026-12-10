@@ -1,0 +1,22 @@
+{
+  "requirements.txt": "2b5a13a90e199d9ee3a6c14b3ac3b8aeb5fc0ceecd321625f298f222cda9a0d9",
+  "README.md": "9badec47eee5456f148a1a113293bbaebf91a6bb27e3b228b5afc6623183b83c",
+  "examples/sample_output.json": "4c5fd68e2f5a4b1d34b9e9a63910149464a614b4ad3d6131cd83cf5a132bf3ab",
+  "documentation/portability.json": "dd68d09fddc7e6c8ec41047a2b04ab3351a747603f333085cb6818e702a68621",
+  "documentation/environment.json": "0d488c07cc3550e880d2f27eb5a8779c83590d52a716956476770d50dbc99784",
+  "documentation/quality_holdout.csv": "535a967064480d7940627e067c5e8cfd9769854e796f3741d460002a2d1291bd",
+  "documentation/uncertainty_evaluation.csv": "6a2b7740ea9f65f12d51b1ef44c32932d87b66985fb1712ae3bee13fab363f76",
+  "documentation/benchmark.csv": "95017379f5ed8762740a9e6ae42fbdd7014d5e1557a0f40d164a990e80eb82cf",
+  "documentation/end_to_end.csv": "f9e0b8d013b77f3141d281bc4b1537eceedfd42899838cf634e5cf8b6b1fffac",
+  "documentation/runtime_verification.json": "44363f5a7d83911352e0b8218d6a5a94bb61d087cc303f7d3225b02a6bbddb1f",
+  "pipeline/runtime.py": "e60565c728230b381be31912b59af25bab2bd60b85aad1b59ea111d19781f4b5",
+  "pipeline/__init__.py": "2545fd4aa1eaa42a392c0016fed6080cbe116be41eec5f0b6496f66147e643b1",
+  "pipeline/camera.py": "9019051f583f66fef5c5ee4bfe294f0bf29efe5c7a0fc8cfac7739669a338df4",
+  "pipeline/inference.py": "03825fca16f2ee616e457c687c2e622740c1c6071c81735bd0734da86a4cb80a",
+  "config/quality.json": "8be9aacab45348560c20f6182673ee08b347f4373b3bc5a1ce62c9b741e1f7cc",
+  "config/uncertainty.json": "424a29148b7f68ae531b35e6a5c491ec3f1bc14a99589a274d7cf8eab94fe476",
+  "config/model.json": "96b37f48b3b716ff596e5b1fb94105d83a604ba748c3c2e097d80e01f5710542",
+  "models/B50_nih_raw.pt": "a1710bb4d93dad031b397850ad8c4acc7d9a7572f8c9bbda2228fafef2ba5cd0",
+  "models/densenet121_B_filtered.pt": "a792181a66b16a0aaff89d292c122f2faf9cd74d32904cf2e2fa1417e2a45bdf",
+  "models/final_efficientnet_b0_F3_42.pt": "ef2bd00f66f489f9f0ec27cf3fce706a1015f751fc6b94d39484fea8faa5539d"
+}

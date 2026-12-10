@@ -1,0 +1,6 @@
+{
+  "cpu_subprocess_pass": true,
+  "max_probability_difference": 0.0,
+  "fixture": "synthetic gradient",
+  "upstream_paths_required": false
+}

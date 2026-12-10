@@ -1,0 +1,185 @@
+{
+  "initial": {
+    "quality": {
+      "status": "recapture_suggested",
+      "boundary": "automatic",
+      "flags": [
+        "glare"
+      ],
+      "guidance": [
+        "Adjust camera or light angle to remove visible reflections."
+      ],
+      "metrics": {
+        "glare_fraction": 0.027238830061983473,
+        "dark_fraction": 0.0,
+        "blur_score": 53.93082809448242,
+        "illumination_range": 0.5814536809921265,
+        "perspective_ratio": 1.1361504793167114
+      },
+      "corners": [
+        [
+          83.0,
+          85.0
+        ],
+        [
+          575.0,
+          68.0
+        ],
+        [
+          571.0,
+          577.0
+        ],
+        [
+          87.0,
+          533.0
+        ]
+      ],
+      "homography": [
+        [
+          1.1584544127640808,
+          -0.010343342971107896,
+          -95.27253210687451
+        ],
+        [
+          0.03935843792305009,
+          1.139079497537685,
+          -100.08850763831639
+        ],
+        [
+          0.00028471834480781673,
+          -3.736967735205269e-05,
+          1.0
+        ]
+      ]
+    },
+    "predictions": {},
+    "heatmaps": {},
+    "research_only": true,
+    "status": "recapture_suggested",
+    "attempt": 0
+  },
+  "recapture": {
+    "quality": {
+      "status": "provisional_pass",
+      "boundary": "automatic",
+      "flags": [],
+      "guidance": [],
+      "metrics": {
+        "glare_fraction": 0.0,
+        "dark_fraction": 0.0,
+        "blur_score": 61.95634460449219,
+        "illumination_range": 0.5064011812210083,
+        "perspective_ratio": 1.1361504793167114
+      },
+      "corners": [
+        [
+          83.0,
+          85.0
+        ],
+        [
+          575.0,
+          68.0
+        ],
+        [
+          571.0,
+          577.0
+        ],
+        [
+          87.0,
+          533.0
+        ]
+      ],
+      "homography": [
+        [
+          1.1584544127640808,
+          -0.010343342971107896,
+          -95.27253210687451
+        ],
+        [
+          0.03935843792305009,
+          1.139079497537685,
+          -100.08850763831639
+        ],
+        [
+          0.00028471834480781673,
+          -3.736967735205269e-05,
+          1.0
+        ]
+      ]
+    },
+    "predictions": {
+      "Effusion": {
+        "probability": 0.8373519866402706,
+        "entropy": 0.6406069753154797,
+        "disagreement": 0.09548325091600418,
+        "research_threshold": 0.5772987420786035,
+        "research_positive": true,
+        "deferred": false
+      },
+      "Cardiomegaly": {
+        "probability": 0.0015942856014758238,
+        "entropy": 0.01711372898553483,
+        "disagreement": 0.001956876367330551,
+        "research_threshold": 0.10952851155834478,
+        "research_positive": false,
+        "deferred": false
+      },
+      "Pneumothorax": {
+        "probability": 0.09056547631681348,
+        "entropy": 0.43835449222320017,
+        "disagreement": 0.06965674459934235,
+        "research_threshold": 0.21145129435774956,
+        "research_positive": false,
+        "deferred": false
+      },
+      "Atelectasis": {
+        "probability": 0.24900607815745893,
+        "entropy": 0.8096989916832175,
+        "disagreement": 0.05809226259589195,
+        "research_threshold": 0.5342942014023698,
+        "research_positive": false,
+        "deferred": false
+      },
+      "Consolidation": {
+        "probability": 0.046911166443655276,
+        "entropy": 0.27312800802141257,
+        "disagreement": 0.006498825736343861,
+        "research_threshold": 0.169244675642538,
+        "research_positive": false,
+        "deferred": false
+      },
+      "Mass": {
+        "probability": 0.04525287781299835,
+        "entropy": 0.2658785224029915,
+        "disagreement": 0.008051661774516106,
+        "research_threshold": 0.2334733946134099,
+        "research_positive": false,
+        "deferred": false
+      },
+      "Nodule": {
+        "probability": 0.16396129454529443,
+        "entropy": 0.6437025632492237,
+        "disagreement": 0.07879386842250824,
+        "research_threshold": 0.3230865333988236,
+        "research_positive": false,
+        "deferred": false
+      }
+    },
+    "heatmaps": {},
+    "research_only": true,
+    "status": "research_output",
+    "attempt": 1,
+    "experimental_quality_override": false
+  },
+  "comparison": {
+    "quality_delta": {
+      "dark_fraction": 0.0,
+      "perspective_ratio": 0.0,
+      "glare_fraction": -0.027238830061983473,
+      "blur_score": 8.025516510009766,
+      "illumination_range": -0.07505249977111816
+    },
+    "prediction_delta": {},
+    "warning": "Changes in confidence do not establish correctness. Same film must be confirmed by caller."
+  }
+}

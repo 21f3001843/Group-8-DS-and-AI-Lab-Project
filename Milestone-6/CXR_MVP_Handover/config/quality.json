@@ -1,0 +1,13 @@
+{
+  "limits": {
+    "glare_fraction": 0.0,
+    "dark_fraction": 0.0,
+    "blur_score": 49.774840927124025,
+    "perspective_ratio": 1.147740125656128,
+    "illumination_range": 1000000000.0
+  },
+  "illumination_advisory_only": true,
+  "target_clean_request": 0.15,
+  "development_constraint_met": true,
+  "provisional": true
+}

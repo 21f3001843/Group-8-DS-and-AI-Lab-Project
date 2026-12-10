@@ -1,0 +1,14 @@
+{
+  "entropy_max": {
+    "Effusion": 0.861761972484772,
+    "Cardiomegaly": 0.22531060637205597,
+    "Pneumothorax": 0.5908506293342244,
+    "Atelectasis": 0.9456417367952088,
+    "Consolidation": 0.5640863494630972,
+    "Mass": 0.6323108695955217,
+    "Nodule": 0.8196253330349514
+  },
+  "target_coverage": 0.75,
+  "fit_role": "B6 calibration",
+  "provisional": true
+}

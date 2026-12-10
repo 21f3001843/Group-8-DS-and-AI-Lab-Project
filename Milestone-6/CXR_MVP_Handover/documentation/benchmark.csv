@@ -1,0 +1,2 @@
+device,n,median_s,p95_s,single_label_cam_s,full_camera_s,full_camera_status,peak_process_rss_mib,peak_gpu_mib,threads
+cpu,8,0.596023243000019,0.6646541698500101,0.651417787000014,0.6426621210000008,research_output,1308.6640625,,4
